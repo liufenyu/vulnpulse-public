@@ -1,0 +1,53 @@
+name: "🏷️ Request a Product / Stack Tag"
+description: "Suggest a new runtime, framework, database, cloud component, or AI stack for the canonical Product Registry."
+title: "[Product Tag] "
+labels: ["product-registry", "enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Request a new canonical product tag so VulnPulse can accurately match CVEs for your stack with CPE 2.3 / PURL rules and anti-noise exclusions.
+  - type: input
+    id: product_name
+    attributes:
+      label: "Product / Stack Name"
+      description: "Official name of the software, framework, or infrastructure component."
+      placeholder: "e.g., Caddy, ClickHouse, RabbitMQ, LiteLLM"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: "Category"
+      options:
+        - "Backend Framework / Runtime"
+        - "Frontend / Web"
+        - "Database / Cache / Search"
+        - "Cloud Native / DevOps / OS"
+        - "AI / LLM Infrastructure"
+        - "Security / Networking"
+        - "Other"
+    validations:
+      required: true
+  - type: input
+    id: upstream_url
+    attributes:
+      label: "Official Website or Repository URL"
+      placeholder: "https://github.com/..."
+    validations:
+      required: true
+  - type: textarea
+    id: identifiers
+    attributes:
+      label: "Known CPE 2.3 / PURL / Ecosystem Identifiers (Optional)"
+      description: "If you know the NVD CPE vendor:product or package ecosystem (npm, PyPI, Go, Cargo, Maven, Packagist), share them here."
+      placeholder: "e.g., cpe:2.3:a:vendor:product / pkg:pypi/..."
+    validations:
+      required: false
+  - type: textarea
+    id: sample_cves
+    attributes:
+      label: "Sample CVEs or False-Positive Notes (Optional)"
+      description: "Any example CVE IDs that should match (or third-party plugins that should be excluded)."
+    validations:
+      required: false

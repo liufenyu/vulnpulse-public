@@ -1,0 +1,47 @@
+name: "🐛 Bug Report"
+description: "Report a UI issue, false positive/negative tag match, broken link, or delivery bug."
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Affected Area"
+      options:
+        - "Public Advisory Feed / Search"
+        - "Advisory Detail / Risk Scorecard"
+        - "Product Tag Matching (False Positive / Missing Tag)"
+        - "Subscription Profiles & Alerts"
+        - "Notification Channel Delivery"
+        - "Localization (en / ja / zh)"
+        - "Mobile / Responsive Layout"
+        - "Other"
+    validations:
+      required: true
+  - type: input
+    id: url_or_cve
+    attributes:
+      label: "Page URL or CVE ID (if applicable)"
+      placeholder: "https://vuln-pulse.assistant-box.com/en/intel/..."
+    validations:
+      required: false
+  - type: textarea
+    id: description
+    attributes:
+      label: "What happened?"
+      description: "Describe the unexpected behavior clearly."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "What did you expect to happen?"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: "Browser / Device / Language"
+      placeholder: "e.g., Chrome 131 on macOS, English"
+    validations:
+      required: false

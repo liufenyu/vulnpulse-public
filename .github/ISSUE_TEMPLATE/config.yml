@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "🌐 VulnPulse Live Portal"
+    url: https://vuln-pulse.assistant-box.com
+    about: "Browse 95,000+ indexed advisories, risk scorecards, and subscribe for free."
+  - name: "📖 Data Sources, Risk Rubric & Plans"
+    url: https://vuln-pulse.assistant-box.com/en/guide
+    about: "Learn how VulnPulse ingests NVD, OSV/GHSA, CISA KEV/EPSS, and JPCERT/MyJVN."
+  - name: "💬 Community Discussions & Q&A"
+    url: https://github.com/liufenyu/vulnpulse-public/discussions
+    about: "Ask questions, share your stack alert workflows, or discuss ideas."

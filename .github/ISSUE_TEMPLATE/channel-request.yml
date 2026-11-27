@@ -1,0 +1,30 @@
+name: "🔔 Request a Notification Channel"
+description: "Suggest a new chat, incident management, or webhook platform for VulnPulse alert delivery."
+title: "[Channel] "
+labels: ["notification-channel", "enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        VulnPulse currently supports 11 notification channels (Email, Slack, Microsoft Teams, Discord, LINE, Chatwork, LINE WORKS, Feishu/Lark, DingTalk, WeCom, and Generic HMAC Webhook). Let us know which platform you need next.
+  - type: input
+    id: platform
+    attributes:
+      label: "Platform / Tool Name"
+      placeholder: "e.g., PagerDuty, Opsgenie, Telegram, Mattermost, Linear, Jira"
+    validations:
+      required: true
+  - type: input
+    id: docs_url
+    attributes:
+      label: "Webhook / Bot API Documentation URL"
+      placeholder: "https://..."
+    validations:
+      required: false
+  - type: textarea
+    id: use_case
+    attributes:
+      label: "Workflow & Formatting Expectations"
+      description: "How does your team triage alerts on this platform? (e.g., severity color cards, severity routing, thread grouping)"
+    validations:
+      required: true

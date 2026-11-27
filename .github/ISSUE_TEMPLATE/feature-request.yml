@@ -1,0 +1,25 @@
+name: "✨ Feature Request"
+description: "Propose a new capability, workflow improvement, or upstream feed integration."
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Problem or Workflow Need"
+      description: "What problem are you trying to solve in your vulnerability triage or DevSecOps workflow?"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "Proposed Solution"
+      description: "Describe how you envision this feature working in VulnPulse."
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: "Additional Context (Optional)"
+    validations:
+      required: false
